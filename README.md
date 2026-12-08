@@ -7,7 +7,7 @@ I design, industrialize, and optimize **end-to-end AI, LLM, and distributed data
 ---
 
 ### 🚀 Highlighted Production Architecture
-* **[Multi-Pipeline AI Production Portfolio](https://github.com)** — Enterprise ecosystem of **23 FastAPI microservices** orchestrated with **Docker, Kubernetes, Helm & KEDA**:
+* **[Multi-Pipeline AI Production Portfolio](https://github.com/stlamboni-spec/Portfolio-IA--Selection)** — Enterprise ecosystem of **23 FastAPI microservices** orchestrated with **Docker, Kubernetes, Helm & KEDA**:
   * **Hybrid RAG & Vector Search**: +50,000 indexed documents (**FAISS**) with **Redis** semantic caching (**P95 latency < 180 ms**).
   * **FinOps & Model Optimization**: **INT8 / 4-bit** quantization cutting GPU inference costs by **40 %** and VRAM usage by **55 %**.
   * **Fine-Tuning & Continuous Eval**: **PEFT / LoRA** pipelines (**PyTorch**) paired with automated faithfulness evaluation (**-35 % hallucinations**).
@@ -25,5 +25,5 @@ I design, industrialize, and optimize **end-to-end AI, LLM, and distributed data
 ---
 
 ### 🤝 Let's Connect
-* 💼 **Freelance / Remote Missions**: Available for AI, MLOps & Data Engineering projects (English & French)
-* 📍 Based in **Lomé, Togo** · Working worldwide (Remote)
+ 💼 **Freelance / Remote Missions**: Available for AI, MLOps & Data Engineering projects (English & French)
+ 📍 Based in **Lomé, Togo** · Working worldwide (Remote)
